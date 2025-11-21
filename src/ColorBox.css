@@ -1,0 +1,8 @@
+.ColorBox {
+    width: 20%;
+    height: 20%;
+    cursor: pointer;
+    min-width: 100px;
+    min-height: 100px;
+    
+};
